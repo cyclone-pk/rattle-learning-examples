@@ -1,0 +1,11 @@
+// SPDX-License-Identifier: Apache-2.0
+// Exercise for the lesson `numbers-in-depth`: Numbers in depth
+//
+// A step counter must never go past its largest value and must not panic. Write `next`.
+//
+// Hint: One of the four additions stops at the largest value.
+
+#[total]
+fn next(steps: u32) -> u32 {
+    // your code
+}

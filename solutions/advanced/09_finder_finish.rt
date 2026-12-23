@@ -1,0 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Solution for the lesson `finder-finish`. Not compiled.
+
+fn first_match(mask: u64) -> Option<u32> {
+    if mask == 0 { None } else { Some(mask.trailing_zeros()) }
+}

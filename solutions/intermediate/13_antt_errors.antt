@@ -1,0 +1,10 @@
+-- SPDX-License-Identifier: Apache-2.0
+-- Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+-- Solution for the lesson `antt-errors`. Not compiled.
+
+triple : ℕ → ℕ
+triple n = n + n + n
+
+triple-zero : triple zero ≡ zero
+unfolding triple
+triple-zero = refl

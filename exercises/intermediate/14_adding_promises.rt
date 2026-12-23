@@ -1,0 +1,12 @@
+// SPDX-License-Identifier: Apache-2.0
+// Exercise for the lesson `adding-promises`: Adding promises step by step
+//
+// Make this dialect function promise that it does not panic. Add the mark, and a `requires`
+// that makes it true.
+//
+// Hint: The addition panics only for the largest `u8`.
+
+pub fn next(x: u8) -> u8
+{
+    x + 1
+}

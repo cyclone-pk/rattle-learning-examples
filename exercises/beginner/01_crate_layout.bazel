@@ -1,0 +1,14 @@
+# SPDX-License-Identifier: Apache-2.0
+# Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+# Exercise for the lesson `crate-layout`: How a project is laid out
+#
+# Write a `BUILD.bazel` file for a library crate named `shapes` that depends on `std`.
+#
+# Hint: Use the library rule in both the `load` line and the call.
+
+load("@rattle//bazel:rules.bzl", "____")
+
+____(
+    name = "____",
+    deps = ["____"],
+)

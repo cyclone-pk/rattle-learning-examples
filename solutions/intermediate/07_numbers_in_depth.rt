@@ -1,0 +1,7 @@
+// SPDX-License-Identifier: Apache-2.0
+// Solution for the lesson `numbers-in-depth`. Not compiled.
+
+#[total]
+fn next(steps: u32) -> u32 {
+    steps.saturating_add(1)
+}

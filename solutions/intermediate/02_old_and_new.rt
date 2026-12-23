@@ -1,0 +1,10 @@
+// SPDX-License-Identifier: Apache-2.0
+// Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+// Solution for the lesson `old-and-new`. Not compiled.
+
+fn bump(n: &mut u8)
+    requires { n.old < 255 }
+    ensures { n.new ≡ n.old + 1 }
+{
+    *n += 1;
+}

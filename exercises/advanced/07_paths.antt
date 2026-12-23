@@ -1,0 +1,9 @@
+-- SPDX-License-Identifier: Apache-2.0
+-- Exercise for the lesson `paths`: Equality is a path
+--
+-- Use `ap` and `sym` to finish the proof: from `x ≡ y`, show that `f y ≡ f x`.
+--
+-- Hint: First follow the path with `f`, and then turn it around.
+
+back : {A B : Type 0} (f : A → B) {x y : A} → x ≡ y → f y ≡ f x
+back f p = ?

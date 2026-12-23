@@ -1,0 +1,14 @@
+// SPDX-License-Identifier: Apache-2.0
+// Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+// Exercise for the lesson `variables`: Variables
+//
+// Make a variable `score` that starts at 10, then add 5 to it, then return it from the
+// function.
+//
+// Hint: A variable that changes needs `mut`.
+
+fn final_score() -> u32 {
+    let ____ score = 10;
+    ____
+    score
+}

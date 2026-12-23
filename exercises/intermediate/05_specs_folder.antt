@@ -1,0 +1,10 @@
+-- SPDX-License-Identifier: Apache-2.0
+-- Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+-- Exercise for the lesson `specs-folder`: Your own words: the specs folder
+--
+-- Write a specification `smaller` that gives the smaller of two numbers.
+--
+-- Hint: It is `larger` with the last two inputs swapped.
+
+abbrev pub smaller : ℕ → ℕ → ℕ
+smaller x y = ____

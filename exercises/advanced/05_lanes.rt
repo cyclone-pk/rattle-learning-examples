@@ -1,0 +1,11 @@
+// SPDX-License-Identifier: Apache-2.0
+// Exercise for the lesson `lanes`: Many numbers at once
+//
+// Write a function that adds 10 to each of four `u32` numbers with SIMD, wrapping at the
+// end.
+//
+// Hint: Turn the array into lanes, add a splat, and turn it back.
+
+fn add_ten(numbers: [u32; 4]) -> [u32; 4] {
+    // your code
+}

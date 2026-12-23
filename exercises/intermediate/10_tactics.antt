@@ -1,0 +1,10 @@
+-- SPDX-License-Identifier: Apache-2.0
+-- Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+-- Exercise for the lesson `tactics`: A small toolbox of tactics
+--
+-- Write the answer for `next`, whose only goal is `overflow_add-result`.
+--
+-- Hint: It has the same shape as the proof of `previous`.
+
+pub next {𝓁} : next-needs {𝓁}
+next = record { ____ = λ known. ____ }

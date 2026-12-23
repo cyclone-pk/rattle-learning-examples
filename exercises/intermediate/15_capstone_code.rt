@@ -1,0 +1,15 @@
+// SPDX-License-Identifier: Apache-2.0
+// Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+// Exercise for the lesson `capstone-code`: The code and its contract
+//
+// Someone wrote `x <= limit` by mistake. Correct the body so that it matches `specs.below`,
+// which uses `ltb`, meaning strictly less.
+//
+// Hint: The two versions differ only for items equal to the limit. With the mistake, the
+// proof could not succeed.
+
+for &x in items {
+    if x <= limit {
+        kept.push(x);
+    }
+}

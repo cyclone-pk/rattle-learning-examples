@@ -1,0 +1,12 @@
+// SPDX-License-Identifier: Apache-2.0
+// Exercise for the lesson `iterators-and-closures`: Iterators and closures
+//
+// Using an iterator chain, count how many numbers in a slice are above a limit. Use the Rust
+// dialect.
+//
+// Hint: `filter` gets a reference to an item that is itself a reference, so it takes two
+// stars.
+
+fn count_above(items: &[u32], limit: u32) -> usize {
+    // your code
+}

@@ -1,0 +1,10 @@
+// SPDX-License-Identifier: Apache-2.0
+// Exercise for the lesson `patterns-in-full`: More ways to match
+//
+// Write `size_word`, which returns "none" for 0, "few" for 1 to 5 and "many" for the rest.
+//
+// Hint: Use a range pattern with `..=`.
+
+fn size_word(count: u32) -> &'static str {
+    // your code
+}

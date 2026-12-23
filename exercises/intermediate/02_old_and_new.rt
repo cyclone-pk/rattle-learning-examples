@@ -1,0 +1,15 @@
+// SPDX-License-Identifier: Apache-2.0
+// Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+// Exercise for the lesson `old-and-new`: Contracts about change
+//
+// Write the contract for a function that adds one to a number in place. It must not
+// overflow.
+//
+// Hint: The largest `u8` is 255, so the old value must be below that.
+
+fn bump(n: &mut u8)
+    requires { ____ }
+    ensures { ____ }
+{
+    *n += 1;
+}

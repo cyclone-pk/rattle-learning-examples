@@ -1,0 +1,13 @@
+// SPDX-License-Identifier: Apache-2.0
+// Exercise for the lesson `macro-rules`: Your first macro
+//
+// Write a macro `square!` that multiplies an expression by itself, but computes it only
+// once.
+//
+// Hint: Store the value in a variable first. The second pair of braces makes a block.
+
+macro_rules! square {
+    ($value:expr) => {
+        // your code
+    };
+}

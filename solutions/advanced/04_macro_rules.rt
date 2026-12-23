@@ -1,0 +1,9 @@
+// SPDX-License-Identifier: Apache-2.0
+// Solution for the lesson `macro-rules`. Not compiled.
+
+macro_rules! square {
+    ($value:expr) => {{
+        let value = $value;
+        value * value
+    }};
+}

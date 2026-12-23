@@ -1,0 +1,7 @@
+// SPDX-License-Identifier: Apache-2.0
+// Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+// Solution for the lesson `main-in-plain-rattle`. Not compiled.
+
+fn main() -> u8 {
+    3
+}

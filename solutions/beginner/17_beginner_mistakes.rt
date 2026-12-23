@@ -1,0 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Solution for the lesson `beginner-mistakes`. Not compiled.
+
+pub fn larger(a: u8, b: u8) -> u8
+    requires { a ≢ b }
+    ensures { result ≡ max a b }

@@ -1,0 +1,14 @@
+// SPDX-License-Identifier: Apache-2.0
+// Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+// Exercise for the lesson `if-and-match`: Choosing with if and match
+//
+// Write `clamp_to_nine`, which returns `n` if it is at most 9 and otherwise 9. Add a
+// contract that promises a result of at most 9.
+//
+// Hint: The result is described with `result` in the contract.
+
+fn clamp_to_nine(n: u8) -> u8
+    ensures { ____ }
+{
+    if ____ { ____ } else { ____ }
+}

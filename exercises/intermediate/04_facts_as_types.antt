@@ -1,0 +1,11 @@
+-- SPDX-License-Identifier: Apache-2.0
+-- Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+-- Exercise for the lesson `facts-as-types`: Facts are types, proofs are values
+--
+-- Prove that and can be turned around. The input `h` is a pair, so take it apart with `.0`
+-- and `.1`.
+--
+-- Hint: You need a proof of B first, and then a proof of A.
+
+swap_and : {A B : Type 0} → A × B → B × A
+swap_and h = ____

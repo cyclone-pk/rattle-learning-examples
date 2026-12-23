@@ -1,0 +1,12 @@
+// SPDX-License-Identifier: Apache-2.0
+// Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+// Solution for the lesson `loops`. Not compiled.
+
+pub fn is_sorted(bytes: &[u8]) -> bool {
+    for i in 1..bytes.len() {
+        if bytes[i - 1] > bytes[i] {
+            return false;
+        }
+    }
+    true
+}

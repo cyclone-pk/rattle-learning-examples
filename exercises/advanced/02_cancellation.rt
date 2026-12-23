@@ -1,0 +1,9 @@
+// SPDX-License-Identifier: Apache-2.0
+// Exercise for the lesson `cancellation`: Contracts for cancelled work
+//
+// In `take_two`, someone moves the line `*next = copy;` between the two awaits. Which clause
+// can no longer be proved, and why? Write your answer as a comment.
+//
+// Hint: Think of the future being dropped at the second `await`.
+
+// Your answer:

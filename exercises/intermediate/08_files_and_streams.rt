@@ -1,0 +1,12 @@
+// SPDX-License-Identifier: Apache-2.0
+// Exercise for the lesson `files-and-streams`: Files, arguments and streams
+//
+// Write a function that returns how many lines a text file has. Use the Rust dialect.
+//
+// Hint: Read the text with `?`, then count what `lines()` gives.
+
+use std::{fs, io};
+
+fn count_lines(path: &str) -> io::Result<usize> {
+    // your code
+}

@@ -1,0 +1,10 @@
+// SPDX-License-Identifier: Apache-2.0
+// Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+// Solution for the lesson `invariants-and-models`. Not compiled.
+
+#[derive(Drop)]
+pub struct Twins {
+    left: u8,
+    right: u8,
+    ghost same: { left ≡ right },
+}

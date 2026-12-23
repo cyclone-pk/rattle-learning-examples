@@ -1,0 +1,12 @@
+# SPDX-License-Identifier: Apache-2.0
+# Unofficial learning example. Not compiled by the authors of this collection.
+
+load("@rattle//bazel:rules.bzl", "rattle_library")
+
+rattle_library(
+    name = "sift",
+    deps = [
+        "@rattle//library/std",
+    ],
+    visibility = ["//visibility:public"],
+)

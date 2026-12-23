@@ -1,0 +1,6 @@
+-- SPDX-License-Identifier: Apache-2.0
+-- Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+-- Solution for the lesson `tactics`. Not compiled.
+
+pub next {𝓁} : next-needs {𝓁}
+next = record { overflow_add-result = λ known. omega }

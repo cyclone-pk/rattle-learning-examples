@@ -1,0 +1,15 @@
+// SPDX-License-Identifier: Apache-2.0
+// Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+// Exercise for the lesson `hello`: Hello, Rattle
+//
+// Change the program so that it stores your city in a variable called `city` and prints a
+// sentence using it.
+//
+// Hint: Put the variable name in curly braces inside the text.
+
+#![dialect(Rust)]
+
+fn main() {
+    let city = "____";
+    println!("____");
+}

@@ -1,0 +1,9 @@
+// SPDX-License-Identifier: Apache-2.0
+// Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+// Solution for the lesson `variables`. Not compiled.
+
+fn final_score() -> u32 {
+    let mut score = 10;
+    score += 5;
+    score
+}

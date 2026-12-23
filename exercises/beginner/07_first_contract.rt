@@ -1,0 +1,15 @@
+// SPDX-License-Identifier: Apache-2.0
+// Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+// Exercise for the lesson `first-contract`: Your first contract
+//
+// Complete the contract. The function returns the difference of two numbers, and needs the
+// first to be larger. Promise that the result is at least 1.
+//
+// Hint: If `high` is strictly larger, the difference cannot be zero.
+
+fn gap(high: u8, low: u8) -> u8
+    requires { ____ }
+    ensures { ____ }
+{
+    high - low
+}

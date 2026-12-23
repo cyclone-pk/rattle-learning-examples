@@ -1,0 +1,11 @@
+-- SPDX-License-Identifier: Apache-2.0
+-- Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+-- Exercise for the lesson `reading-antt`: Reading AnTT
+--
+-- Write a function `double` in the same style, by cases on `zero` and `suc n`.
+--
+-- Hint: One more in the input means two more in the output.
+
+double : ℕ → ℕ
+double zero = ____
+double (suc n) = ____

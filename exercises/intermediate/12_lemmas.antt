@@ -1,0 +1,12 @@
+-- SPDX-License-Identifier: Apache-2.0
+-- Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+-- Exercise for the lesson `lemmas`: Lemmas and induction
+--
+-- Prove by induction that joining the empty list to the end changes nothing. Use `ap (λ l. x
+-- ∷ l)` to put `x` in front of both sides of an equation.
+--
+-- Hint: The empty case holds by computing. The other case uses the lemma for `xs`.
+
+append_nothing : (xs : List ℕ) → xs ++ [] ≡ xs
+append_nothing [] = ____
+append_nothing (x ∷ xs) = ap (λ l. x ∷ l) (____)

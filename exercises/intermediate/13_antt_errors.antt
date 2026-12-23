@@ -1,0 +1,13 @@
+-- SPDX-License-Identifier: Apache-2.0
+-- Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+-- Exercise for the lesson `antt-errors`: AnTT's errors, one by one
+--
+-- The proof below is refused because the definition is closed. Add the missing line.
+--
+-- Hint: The line goes between the signature and the proof.
+
+triple : ℕ → ℕ
+triple n = n + n + n
+
+triple-zero : triple zero ≡ zero
+triple-zero = refl

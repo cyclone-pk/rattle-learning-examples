@@ -1,0 +1,10 @@
+// SPDX-License-Identifier: Apache-2.0
+// Exercise for the lesson `finder-finish`: Finish, and where to go from here
+//
+// Write `first_match` for one block. It returns `None` if the mask is 0.
+//
+// Hint: Test for 0 first.
+
+fn first_match(mask: u64) -> Option<u32> {
+    // your code
+}

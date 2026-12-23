@@ -1,0 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Solution for the lesson `running-futures`. Not compiled.
+
+async fn add_later(a: u8, b: u8) -> u8 {
+    later(a).await.wrapping_add(later(b).await)
+}

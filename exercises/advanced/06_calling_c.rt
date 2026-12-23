@@ -1,0 +1,12 @@
+// SPDX-License-Identifier: Apache-2.0
+// Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+// Exercise for the lesson `calling-c`: Calling C
+//
+// Declare the C function `abs`, which takes and returns a `c_int`, and is fine for any call
+// that you make here.
+//
+// Hint: Use `safe fn`, and end with a semicolon.
+
+unsafe extern "C" {
+    // your code
+}

@@ -1,0 +1,12 @@
+# SPDX-License-Identifier: Apache-2.0
+# Unofficial learning example. Not compiled by the authors of this collection.
+# Rewritten for use outside the Rattle tree, after rattle/tests/programs/asm_identity/BUILD.bazel.
+
+load("@rattle//bazel:rules.bzl", "rattle_binary")
+
+rattle_binary(
+    name = "asm_identity",
+    deps = [
+        "@rattle//library/std",
+    ],
+)

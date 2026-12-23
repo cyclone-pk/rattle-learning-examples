@@ -1,0 +1,8 @@
+// SPDX-License-Identifier: Apache-2.0
+// Solution for the lesson `finder-code`. Not compiled.
+
+fn count_matches(bytes: &[u8], byte: u8) -> u32
+    requires { 16 ≤ length bytes.now }
+{
+    matching(bytes, byte).count_ones()
+}

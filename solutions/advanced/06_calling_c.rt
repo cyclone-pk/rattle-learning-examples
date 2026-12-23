@@ -1,0 +1,7 @@
+// SPDX-License-Identifier: Apache-2.0
+// Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+// Solution for the lesson `calling-c`. Not compiled.
+
+unsafe extern "C" {
+    safe fn abs(value: c_int) -> c_int;
+}

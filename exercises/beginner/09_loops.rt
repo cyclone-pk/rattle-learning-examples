@@ -1,0 +1,16 @@
+// SPDX-License-Identifier: Apache-2.0
+// Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+// Exercise for the lesson `loops`: Repeating with loops
+//
+// Fill in the loop so that it returns `true` only if every item is at most the next one.
+//
+// Hint: Start at 1, so that `i - 1` is still a valid position.
+
+pub fn is_sorted(bytes: &[u8]) -> bool {
+    for i in ____ {
+        if ____ {
+            return false;
+        }
+    }
+    true
+}

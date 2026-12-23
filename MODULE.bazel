@@ -1,0 +1,12 @@
+# SPDX-License-Identifier: Apache-2.0
+# Unofficial learning example. Not compiled by the authors of this collection.
+# After rattle/tests/outside/MODULE.bazel in the official repository.
+#
+# Put a clone of https://github.com/anthropics/rattle beside this folder, or change the path.
+# Copy its file .bazelversion here too, so that the same version of Bazel is used.
+
+bazel_dep(name = "rattle")
+local_path_override(
+    module_name = "rattle",
+    path = "../rattle/rattle",
+)

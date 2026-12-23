@@ -1,0 +1,8 @@
+// SPDX-License-Identifier: Apache-2.0
+// Solution for the lesson `settings-types`. Not compiled.
+
+// in the enum:
+Duplicate(String),
+
+// in the match of fmt:
+SettingsError::Duplicate(key) => write!(f, "'{key}' is set twice"),

@@ -1,0 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Solution for the lesson `lifetimes`. Not compiled.
+
+fn longer<'a>(a: &'a str, b: &'a str) -> &'a str {
+    if a.len() < b.len() { b } else { a }
+}

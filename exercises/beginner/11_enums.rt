@@ -1,0 +1,19 @@
+// SPDX-License-Identifier: Apache-2.0
+// Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+// Exercise for the lesson `enums`: Enums: one of several choices
+//
+// Finish the method that switches a player's turn.
+//
+// Hint: Write the enum's name, two colons and then the variant.
+
+enum Player {
+    X,
+    O,
+}
+
+fn other(player: Player) -> Player {
+    match player {
+        ____ => ____,
+        ____ => ____,
+    }
+}

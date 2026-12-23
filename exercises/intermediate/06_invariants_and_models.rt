@@ -1,0 +1,15 @@
+// SPDX-License-Identifier: Apache-2.0
+// Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+// Exercise for the lesson `invariants-and-models`: Invariants and models for types
+//
+// Write a struct `Twins` with two `u8` fields, `left` and `right`, and an invariant called
+// `same` that says they are equal.
+//
+// Hint: Inside the invariant you can use the field names directly.
+
+#[derive(Drop)]
+pub struct Twins {
+    left: u8,
+    right: u8,
+    ghost ____: { ____ },
+}

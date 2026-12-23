@@ -1,0 +1,5 @@
+-- SPDX-License-Identifier: Apache-2.0
+-- Solution for the lesson `paths`. Not compiled.
+
+back : {A B : Type 0} (f : A → B) {x y : A} → x ≡ y → f y ≡ f x
+back f p = sym (ap f p)

@@ -1,0 +1,10 @@
+// SPDX-License-Identifier: Apache-2.0
+// Exercise for the lesson `lifetimes`: Lifetimes
+//
+// This function returns the longer text. Add the lifetime names.
+//
+// Hint: The result may come from either one, so both need the same name.
+
+fn longer(a: &str, b: &str) -> &str {
+    if a.len() < b.len() { b } else { a }
+}

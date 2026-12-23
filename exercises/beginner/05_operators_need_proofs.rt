@@ -1,0 +1,14 @@
+// SPDX-License-Identifier: Apache-2.0
+// Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+// Exercise for the lesson `operators-need-proofs`: Why a plus sign needs a proof
+//
+// This function subtracts one. For which inputs would it go wrong? Add a `requires` that
+// rules them out.
+//
+// Hint: A `u8` cannot go below zero, so think about the smallest input.
+
+fn previous(count: u8) -> u8
+    requires { ____ }
+{
+    count - 1
+}

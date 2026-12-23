@@ -1,0 +1,12 @@
+// SPDX-License-Identifier: Apache-2.0
+// Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+// Exercise for the lesson `ghost-members`: A trait with a meaning
+//
+// Give `u8` a `Score`, whose value is the number itself.
+//
+// Hint: The ghost member is a function written with `λ`. The body follows the reference with
+// a star.
+
+impl Score for u8 {
+    // your code
+}

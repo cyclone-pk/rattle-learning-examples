@@ -1,0 +1,9 @@
+// SPDX-License-Identifier: Apache-2.0
+// Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+// Solution for the lesson `if-and-match`. Not compiled.
+
+fn clamp_to_nine(n: u8) -> u8
+    ensures { result ≤ 9 }
+{
+    if n < 10 { n } else { 9 }
+}

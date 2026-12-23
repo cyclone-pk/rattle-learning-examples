@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: Apache-2.0
+# Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+# Solution for the lesson `crate-layout`. Not compiled.
+
+load("@rattle//bazel:rules.bzl", "rattle_library")
+
+rattle_library(
+    name = "shapes",
+    deps = ["@rattle//library/std"],
+)

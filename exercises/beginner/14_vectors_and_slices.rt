@@ -1,0 +1,11 @@
+// SPDX-License-Identifier: Apache-2.0
+// Exercise for the lesson `vectors-and-slices`: Lists: vectors and slices
+//
+// Write `last_or_zero`, which returns the last item of a slice, or 0 if it is empty. Use the
+// Rust dialect.
+//
+// Hint: Test for the empty case first, so that `len() - 1` is safe.
+
+fn last_or_zero(items: &[u8]) -> u8 {
+    // your code
+}

@@ -1,0 +1,13 @@
+// SPDX-License-Identifier: Apache-2.0
+// Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+// Exercise for the lesson `pinning`: Pinning: values that stay put
+//
+// Write a struct `Labeled` with a pinned field `body` of type `Fixed` and an ordinary field
+// `label` of type `u8`.
+//
+// Hint: Compare `Tagged` above.
+
+#[derive(Drop)]
+struct Labeled {
+    // your code
+}

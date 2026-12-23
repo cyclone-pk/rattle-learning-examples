@@ -1,0 +1,11 @@
+// SPDX-License-Identifier: Apache-2.0
+// Exercise for the lesson `text-and-formatting`: Text and formatting
+//
+// Write a function `label` that takes a `u32` and returns text such as `#007`, with at least
+// three digits.
+//
+// Hint: The same hole as in `money`, with a width of 3.
+
+fn label(number: u32) -> String {
+    // your code
+}

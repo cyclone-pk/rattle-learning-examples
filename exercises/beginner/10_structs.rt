@@ -1,0 +1,13 @@
+// SPDX-License-Identifier: Apache-2.0
+// Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+// Exercise for the lesson `structs`: Structs and methods
+//
+// Add a method `is_square` that says whether width and height are equal.
+//
+// Hint: A comparison already gives a `bool`, so no `if` is needed.
+
+impl Rectangle {
+    fn is_square(____) -> ____ {
+        ____
+    }
+}

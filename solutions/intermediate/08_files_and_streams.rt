@@ -1,0 +1,8 @@
+// SPDX-License-Identifier: Apache-2.0
+// Solution for the lesson `files-and-streams`. Not compiled.
+
+use std::{fs, io};
+
+fn count_lines(path: &str) -> io::Result<usize> {
+    Ok(fs::read_to_string(path)?.lines().count())
+}

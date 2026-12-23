@@ -1,0 +1,9 @@
+// SPDX-License-Identifier: Apache-2.0
+// Solution for the lesson `adding-promises`. Not compiled.
+
+#[never_panics]
+pub fn next(x: u8) -> u8
+    requires { x < 255 }
+{
+    x + 1
+}

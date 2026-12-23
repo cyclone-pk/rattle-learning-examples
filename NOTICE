@@ -1,0 +1,19 @@
+Proofmoss learning examples for Rattle
+An unofficial collection. Not affiliated with or endorsed by Anthropic.
+
+This collection includes files copied or adapted from Rattle,
+https://github.com/anthropics/rattle, commit 3237c1496bb7566637d2bacf51c67d8c984d4e56,
+under the Apache License, Version 2.0. ATTRIBUTION.md lists each file
+and what was changed. The notice of that project follows.
+
+----------------------------------------------------------------------
+
+Rattle
+Copyright 2026 Anthropic PBC
+
+This product includes software developed at Anthropic PBC.
+
+Third-party notices are in rattle/NOTICE, antt/NOTICE.md, antt/mathlib/NOTICE.md,
+x86-model/x86/NOTICE (Intel XED, Lean 4, Cephes), x86-model/x86-user/NOTICE (Linux) and
+x86-model/x86-run/NOTICE (SplitMix64), and in the files that those name. Code that is ported from
+other projects lies in the folders named third_party, with its licenses.

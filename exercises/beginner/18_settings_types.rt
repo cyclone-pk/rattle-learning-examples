@@ -1,0 +1,10 @@
+// SPDX-License-Identifier: Apache-2.0
+// Exercise for the lesson `settings-types`: The types
+//
+// Add a variant `Duplicate(String)` for a key that appears twice, and give it a message.
+//
+// Hint: Copy the shape of `UnknownKey`.
+
+// in the enum:
+
+// in the match of fmt:

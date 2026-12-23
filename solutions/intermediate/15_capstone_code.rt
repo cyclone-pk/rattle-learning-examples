@@ -1,0 +1,9 @@
+// SPDX-License-Identifier: Apache-2.0
+// Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+// Solution for the lesson `capstone-code`. Not compiled.
+
+for &x in items {
+    if x < limit {
+        kept.push(x);
+    }
+}

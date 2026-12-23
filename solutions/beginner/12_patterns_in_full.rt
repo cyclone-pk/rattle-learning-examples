@@ -1,0 +1,10 @@
+// SPDX-License-Identifier: Apache-2.0
+// Solution for the lesson `patterns-in-full`. Not compiled.
+
+fn size_word(count: u32) -> &'static str {
+    match count {
+        0 => "none",
+        1..=5 => "few",
+        _ => "many",
+    }
+}

@@ -1,0 +1,8 @@
+// SPDX-License-Identifier: Apache-2.0
+// Solution for the lesson `settings-parser`. Not compiled.
+
+// in struct Settings:
+line_width: u32,
+
+// in the match:
+"line_width" => settings.line_width = value.parse()?,

@@ -1,0 +1,11 @@
+// SPDX-License-Identifier: Apache-2.0
+// Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+// Exercise for the lesson `main-in-plain-rattle`: A plain Rattle main
+//
+// Write a plain Rattle `main` that prints nothing and returns the exit status 3.
+//
+// Hint: The exit status is a `u8`. Leave out the semicolon on the last line.
+
+fn main() -> ____ {
+    ____
+}

@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: Apache-2.0
+# Unofficial learning example. Not compiled by the authors of this collection.
+# Rewritten for use outside the Rattle tree, after rattle/tests/programs/by_hand/block/BUILD.bazel.
+
+load("@rattle//bazel:rules.bzl", "rattle_library")
+
+rattle_library(
+    name = "block",
+    deps = [
+        "@rattle//library/std",
+    ],
+    visibility = ["//visibility:public"],
+)

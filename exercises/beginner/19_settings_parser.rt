@@ -1,0 +1,10 @@
+// SPDX-License-Identifier: Apache-2.0
+// Exercise for the lesson `settings-parser`: The parser
+//
+// Add support for a setting `line_width`, a `u32`. Say which two places change.
+//
+// Hint: Follow `font_size` through the program.
+
+// in struct Settings:
+
+// in the match:

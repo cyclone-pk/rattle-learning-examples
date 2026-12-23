@@ -1,0 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Solution for the lesson `cancellation`. Not compiled.
+
+// The `canceled` clause. After the first ticket the real counter
+// has already changed, so a cancellation at the second `await`
+// would leave it at next.old + 1.

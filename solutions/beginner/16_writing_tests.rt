@@ -1,0 +1,8 @@
+// SPDX-License-Identifier: Apache-2.0
+// Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+// Solution for the lesson `writing-tests`. Not compiled.
+
+#[test]
+fn quarter_of_nine() {
+    assert_eq!(quarter(9), 2);
+}

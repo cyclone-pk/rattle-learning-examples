@@ -1,0 +1,11 @@
+// SPDX-License-Identifier: Apache-2.0
+// Exercise for the lesson `beginner-mistakes`: Mistakes that everyone makes
+//
+// This contract was written with Rust habits. Fix the two clauses.
+//
+// Hint: AnTT writes equality as `≡`, its opposite as `≢`, and function calls without
+// parentheses or commas.
+
+pub fn larger(a: u8, b: u8) -> u8
+    requires { a != b }
+    ensures { result == max(a, b) }

@@ -1,0 +1,13 @@
+// SPDX-License-Identifier: Apache-2.0
+// Exercise for the lesson `finder-code`: The code
+//
+// Write a function `count_matches` that uses `matching` and returns how many of the first
+// sixteen bytes match.
+//
+// Hint: Each match is one bit that is on.
+
+fn count_matches(bytes: &[u8], byte: u8) -> u32
+    requires { 16 ≤ length bytes.now }
+{
+    // your code
+}

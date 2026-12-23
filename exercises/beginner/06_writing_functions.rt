@@ -1,0 +1,12 @@
+// SPDX-License-Identifier: Apache-2.0
+// Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+// Exercise for the lesson `writing-functions`: Writing functions
+//
+// Write a function `area` that takes a width and a height as `u32` and returns their
+// product. Use the Rust dialect, so there is nothing to prove.
+//
+// Hint: Give each parameter a type and leave out the last semicolon.
+
+fn area(____) -> ____ {
+    ____
+}

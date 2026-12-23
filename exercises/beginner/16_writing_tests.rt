@@ -1,0 +1,12 @@
+// SPDX-License-Identifier: Apache-2.0
+// Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+// Exercise for the lesson `writing-tests`: Writing tests
+//
+// Write a test named `quarter_of_nine` that checks that `quarter(9)` is 2.
+//
+// Hint: Whole-number division drops the remainder.
+
+#[test]
+fn quarter_of_nine() {
+    // your code
+}

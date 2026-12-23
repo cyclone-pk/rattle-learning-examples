@@ -1,0 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Solution for the lesson `vectors-and-slices`. Not compiled.
+
+fn last_or_zero(items: &[u8]) -> u8 {
+    if items.is_empty() { 0 } else { items[items.len() - 1] }
+}

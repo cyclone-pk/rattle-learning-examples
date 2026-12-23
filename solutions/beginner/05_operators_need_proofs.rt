@@ -1,0 +1,9 @@
+// SPDX-License-Identifier: Apache-2.0
+// Based on material that is Copyright 2026 Anthropic PBC; changed. See ATTRIBUTION.md.
+// Solution for the lesson `operators-need-proofs`. Not compiled.
+
+fn previous(count: u8) -> u8
+    requires { 0 < count }
+{
+    count - 1
+}
